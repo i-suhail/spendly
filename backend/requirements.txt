@@ -1,0 +1,32 @@
+# Flask framework
+Flask==3.0.3
+
+# Cross-Origin Resource Sharing
+flask-cors==4.0.1
+
+# Database ORM
+Flask-SQLAlchemy==3.1.1
+
+# Database migrations
+Flask-Migrate==4.0.7
+
+# MySQL database driver
+PyMySQL==1.1.1
+
+# Encryption utilities
+cryptography==42.0.8
+
+# Password hashing
+bcrypt==4.1.3
+
+# JWT authentication
+PyJWT==2.8.0
+
+# Environment variable management
+python-dotenv==1.0.1
+
+# Razorpay payment gateway
+razorpay==1.4.2
+
+# Stripe payment gateway
+stripe==9.12.0
